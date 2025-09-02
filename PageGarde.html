@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page de Connexion</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        
+        header {
+            <!-- background-color: #007BFF;
+            color: white;
+            padding: 20px 0;
+            -->
+        }
+        
+        main {
+            padding: 20px;
+        }
+        
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 10px 0;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+
+        <img src="img/Logo-Ilnet-Telecom.png">
+
+    </header>
+
+    <main>
+        <div class="login-container">
+
+            <form action="login.php" method="POST">
+
+                <input type="text" style="width: 200px; height: 30px;" id="username" name="username" placeholder="enter your email adress" required><br>
+                <p><b></b></p>
+
+                <input type="password" style="width: 200px; height: 30px;" id="password" name="password" placeholder="enter your password" required><br>
+
+                <p><b></b></p>
+                <a href="page3.html"><b>Forgot password?</b></a>
+
+            </form>
+        </div>
+        <p><b></b></p>
+
+        <style>
+            .custom-button {
+                background-color: #FFA500;
+                color: white;
+                border: none;
+                padding: 10px 20px;
+                cursor: pointer;
+                font-size: 16px;
+            }
+            
+            .custom-button:hover {
+                background-color: #FFA500;
+            }
+        </style>
+
+        <button type="submit" class="custom-button" onclick="window.location.href='div.html';">Connexion</button><br>
+
+        <p><b>fiberflow</b></p>
+    </main>
+</body>
+
+</html>
